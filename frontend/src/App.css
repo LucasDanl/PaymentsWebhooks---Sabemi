@@ -1,0 +1,206 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.painelContainer {
+  font-family: sans-serif;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.badgeStatus {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.badgeStatusSucesso {
+  background: #dcfce7;
+  color: #166534;
+}
+
+
+.badgeStatusErro {
+  background: #db2121;
+  color: #000000;
+}
+
+.badgeStatusDuplicado {
+  background: #db2121;
+  color: #000000;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.divErro {
+  background: #fee2e2;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  color: #991b1b;
+}
+
+.tabsContainer {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.abaBotao {
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  background: transparent;
+  color: #374151;
+  border: none;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+}
+
+.abaBotaoAtiva {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.tabelaSemResultados {
+  padding: 24px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.tabelaCelula {
+  padding: 10px 12px;
+}
+
+.tabelaCelulaDestaque {
+  font-weight: 600;
+}
+
+.tabelaCelulaData {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabelaCabecalhoColuna {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 600;
+}
+
+.tabelaLinhaErro {
+  background: #fff5f5;
+}
+
+.tabelaCelulaPequena {
+  font-size: 12px;
+}
+
+.tabelaCelulaErro {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.painelTitulo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.painelSubtitulo {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.alertaErro {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #991b1b;
+}
+
+.filtrosContainer {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.campoFiltro {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.campoFiltroContrato {
+  min-width: 220px;
+}
+
+.botaoAtualizar {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.botaoAtualizar:hover {
+  opacity: 0.95;
+}

@@ -1,0 +1,21 @@
+# .NET
+backend/bin/
+backend/obj/
+backend/*.user
+backend/appsettings.Development.json
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Docker
+.env
+
+# VS Code
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
